@@ -1,0 +1,1 @@
+This app does not share data with any services.
